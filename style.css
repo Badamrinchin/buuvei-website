@@ -1522,3 +1522,90 @@ html {
   .hero-eyebrow { color: #fff; font-weight: 600; }
 }
 .hero-eyebrow, .hero-sub { text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45); }
+
+/* --- 2026-12: delivery / returns strip --- */
+.perks {
+  width: min(94%, 1740px);
+  margin: 0 auto 8px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.perk {
+  display: flex; align-items: center; gap: 14px;
+  padding: 16px 18px;
+  border: 1px solid #e2d6c5; border-radius: 14px;
+  background: #f8f3ea;
+}
+.perk svg { width: 26px; height: 26px; flex: none; fill: #8b4513; }
+.perk strong { display: block; font-size: 15px; color: #2f261d; margin-bottom: 2px; }
+.perk span { display: block; font-size: 13.5px; line-height: 1.4; color: #5f4c35; }
+@media (max-width: 760px) {
+  .perks { width: calc(100% - 24px); grid-template-columns: 1fr; gap: 8px; }
+  .perk { padding: 12px 14px; }
+}
+
+/* --- 2026-12: Tsagaan Sar gift guide --- */
+.gift-guide {
+  width: min(94%, 1740px);
+  margin: 28px auto 12px;
+  padding: clamp(20px, 3vw, 36px);
+  border-radius: 20px;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(201, 120, 60, 0.28) 0%, rgba(201, 120, 60, 0) 55%),
+    linear-gradient(160deg, #3a2a1d 0%, #241a12 100%);
+  color: #f7efe3;
+  box-sizing: border-box;
+}
+.gift-head { max-width: 760px; }
+.gift-eyebrow { margin: 0 0 6px; font-size: 12.5px; letter-spacing: 1.8px; text-transform: uppercase; color: #e9c89c; font-weight: 600; }
+.gift-guide h2 {
+  margin: 0 0 8px;
+  font-family: "Mogul Cricket", "Georgia", "Times New Roman", serif;
+  font-size: clamp(28px, 3.4vw, 44px);
+  line-height: 1.1;
+  color: #fff;
+  text-align: left;
+}
+.gift-sub { margin: 0 0 18px; font-size: 15px; line-height: 1.5; color: #e7dccb; }
+.gift-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.gift-tab {
+  min-height: 40px; padding: 0 16px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.28); background: transparent; color: #f7efe3;
+  font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+}
+.gift-tab.active { background: #f7efe3; color: #2f261d; border-color: #f7efe3; }
+.gift-row {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(200px, 1fr);
+  gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+  padding-bottom: 6px; scrollbar-width: thin;
+}
+.gift-card {
+  scroll-snap-align: start;
+  display: flex; flex-direction: column;
+  border-radius: 14px; overflow: hidden; background: #f7efe3; color: #2f261d; text-decoration: none;
+  transition: transform .18s ease;
+}
+.gift-card:hover { transform: translateY(-3px); }
+.gift-img { display: block; aspect-ratio: 1 / 1; overflow: hidden; background: #e9dfd0; }
+.gift-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gift-name { padding: 10px 12px 2px; font-size: 14.5px; font-weight: 600; line-height: 1.35; }
+.gift-price { padding: 0 12px 12px; font-size: 14.5px; font-weight: 700; color: #8b4513; }
+.gift-corp {
+  margin-top: 18px; padding: 16px 18px; border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.06);
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+}
+.gift-corp strong { display: block; color: #fff; font-size: 16px; margin-bottom: 2px; }
+.gift-corp span { display: block; font-size: 14px; color: #e7dccb; line-height: 1.45; }
+.gift-corp-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.gift-corp-btn {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.5); color: #fff; text-decoration: none; font-weight: 600; font-size: 14px;
+}
+.gift-corp-btn.primary { background: #f7efe3; color: #2f261d; border-color: #f7efe3; }
+@media (max-width: 760px) {
+  .gift-guide { width: calc(100% - 24px); border-radius: 16px; }
+  .gift-row { grid-auto-columns: 62%; }
+  .gift-corp-btns, .gift-corp-btn { width: 100%; justify-content: center; }
+}

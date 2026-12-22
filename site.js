@@ -16,7 +16,7 @@
   const defaults = {
     products: [
       { title_mn: 'Нэхий олбог', title_en: 'Sheepskin Seat Pad', image_url: 'images/nehii-olbog.jpg', badge: '' },
-      { title_mn: 'Буйдангийн бүтээлэг', title_en: 'Sofa Cover', image_url: 'images/18060.png', badge: '' },
+      { title_mn: 'Буйдангийн бүтээлэг', title_en: 'Sofa Cover', image_url: 'images/18060.jpg', badge: '' },
       { title_mn: 'Үхрийн хөм', title_en: 'Cowhide Rug', image_url: 'images/cow-hide.jpg', badge: '' },
       { title_mn: 'Аксессуар', title_en: 'Accessories', image_url: 'images/mousepad.jpg', badge: '' },
       { title_mn: 'Машины суудлын бүрээс', title_en: 'Car Seat Cover', image_url: 'images/seatcover.jpg', badge: '' },
@@ -76,11 +76,14 @@
       menuAria: 'Цэс нээх',
       categoryAriaSuffix: 'ангилал руу орох',
       heroEyebrow: 'Гар урлалын нэхий бүтээгдэхүүн',
-      heroTitle: 'Гэрт тань дулаан, зөөлөн тав тух',
+      heroTitle: 'Гэрт тань тав тух, дулаан уур амьсгал нэмнэ.',
       heroSub: 'Нарийн ноост меринос хонины нэхийгээр урласан олбог, бүтээлэг, суудлын бүрээс.',
       heroCta: 'Бүтээгдэхүүн үзэх',
       heroOrder: 'Messenger-ээр асуух',
-      soldOut: 'Дууссан'
+      soldOut: 'Дууссан',
+      perk1t: 'Дараа өдөртөө хүргэнэ', perk1d: 'УБ хот дотор 8,000₮. Яаралтай бол UBCab-аар.',
+      perk2t: '48 цагийн буцаалт', perk2d: 'Чанар, үзэмж алдагдаагүй бол буцаана.',
+      perk3t: 'Хүүгүй зээлээр', perk3d: 'Storepay, Pocket-оор урьдчилгаагүй авна.'
     },
     en: {
       navAbout: 'About Us',
@@ -98,11 +101,14 @@
       menuAria: 'Open menu',
       categoryAriaSuffix: 'open category',
       heroEyebrow: 'Handcrafted sheepskin products',
-      heroTitle: 'Warm, soft comfort for your home',
+      heroTitle: 'Bring comfort and a warm atmosphere to your home.',
       heroSub: 'Rugs, sofa covers and car seat covers handcrafted from fine merino sheepskin.',
       heroCta: 'View products',
       heroOrder: 'Ask on Messenger',
-      soldOut: 'Sold out'
+      soldOut: 'Sold out',
+      perk1t: 'Next-day delivery', perk1d: '8,000₮ within Ulaanbaatar. Express by UBCab.',
+      perk2t: '48-hour returns', perk2d: 'If the product is undamaged and as received.',
+      perk3t: 'Interest-free installments', perk3d: 'No down payment with Storepay or Pocket.'
     }
   };
 
@@ -261,7 +267,7 @@
       const title = escapeHtml(displayTitle);
       const rawImage = item.image_url || item.image || '';
       const isMainSofaCover = /Буйдангийн бүтээлэг|Sofa Cover/i.test(displayTitle) || /Буйдангийн бүтээлэг|Sofa Cover/i.test(item.title || '');
-      const resolvedImage = isMainSofaCover ? 'images/18060.png' : (rawImage || 'images/nehii-olbog.jpg');
+      const resolvedImage = isMainSofaCover ? 'images/18060.jpg' : (rawImage || 'images/nehii-olbog.jpg');
       const image = escapeHtml(resolvedImage);
       const badgeValue = pickLocalized(item, 'badge_mn', 'badge_en') || item.badge || '';
       const badge = badgeValue ? '<span class="badge">' + escapeHtml(badgeValue) + '</span>' : '';
@@ -413,6 +419,10 @@
     setText('hero-sub', copy.heroSub);
     setText('hero-cta', copy.heroCta);
     setText('hero-order', copy.heroOrder);
+    ['1', '2', '3'].forEach((n) => {
+      setText('perk' + n + '-t', copy['perk' + n + 't']);
+      setText('perk' + n + '-d', copy['perk' + n + 'd']);
+    });
 
     if (menuToggle) {
       menuToggle.setAttribute('aria-label', copy.menuAria);

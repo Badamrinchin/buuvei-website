@@ -104,8 +104,8 @@
           id: 'sofa-double',
           name: 'Буйдангийн бүтээлэг 240*60см',
           name_en: 'Sofa Cover 240*60 cm',
-          image: 'images/18060.png',
-          gallery: ['images/18060.png'],
+          image: 'images/18060.jpg',
+          gallery: ['images/18060.jpg'],
           useShowcase: true,
           price: '390,000₮',
           price_en: '390,000₮',
@@ -223,9 +223,9 @@
           id: 'acc-carnumber',
           name: 'Машины дугаар',
           name_en: 'Car Number',
-          image: 'images/Carnumber.png',
+          image: 'images/Carnumber.jpg',
           gallery: [
-            'images/Carnumber.png',
+            'images/Carnumber.jpg',
             'https://via.placeholder.com/1200x900/f2eadf/3a3127?text=Car+Number+Preview+2',
             'https://via.placeholder.com/1200x900/e8dcc9/3a3127?text=Car+Number+Preview+3',
             'https://via.placeholder.com/1200x900/ddd0bc/3a3127?text=Car+Number+Preview+4'
@@ -263,9 +263,9 @@
           id: 'acc-luggage-tag',
           name: 'Luggage tag',
           name_en: 'Luggage tag',
-          image: 'images/luggagetag.png',
+          image: 'images/luggagetag.jpg',
           gallery: [
-            'images/luggagetag.png'
+            'images/luggagetag.jpg'
           ],
           useShowcase: true,
           price: '11,000₮',
