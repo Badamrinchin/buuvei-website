@@ -77,6 +77,23 @@
     return entry[mnKey] || entry[enKey] || '';
   }
 
+  function priceLabel(item) {
+    const raw = String((language === 'en' ? (item.price_en || item.price) : item.price) || '');
+    const nums = [];
+    raw.replace(/(\d[\d,]*)\s*(₮|төг|MNT)/gi, function (_, n) {
+      const v = parseInt(n.replace(/,/g, ''), 10);
+      if (!isNaN(v)) nums.push(v);
+      return _;
+    });
+    if (!nums.length) return '';
+    const min = Math.min.apply(null, nums);
+    const formatted = min.toLocaleString('en-US') + '₮';
+    if (nums.length > 1) {
+      return language === 'en' ? 'from ' + formatted : formatted + '-өөс эхлэн';
+    }
+    return formatted;
+  }
+
   function render() {
     const copy = ui[language] || ui.mn;
     document.documentElement.lang = language;
@@ -104,7 +121,11 @@
     titleEl.textContent = categoryName;
     subtitleEl.textContent = category.items.length + ' ' + copy.itemSuffix;
 
-    grid.innerHTML = category.items.map(function (item) {
+    document.title = categoryName + ' | ' + (language === 'en' ? 'Buuvei Brand' : 'Бүүвэй брэнд');
+    const orderedItems = category.items.filter(function (i) { return i.soldOut !== true; })
+      .concat(category.items.filter(function (i) { return i.soldOut === true; }));
+
+    grid.innerHTML = orderedItems.map(function (item) {
       const name = escapeHtml(pickText(item, 'name', 'name_en'));
       const image = escapeHtml(item.image);
       const href = 'product-detail.html?cat=' + encodeURIComponent(slug) + '&item=' + encodeURIComponent(item.id);
@@ -118,6 +139,7 @@
           '<img src="' + image + '" alt="' + name + '">' +
           soldOutLabel +
           '<h3>' + name + '</h3>' +
+          (priceLabel(item) ? '<p class="poster-price">' + escapeHtml(priceLabel(item)) + '</p>' : '') +
         '</a>'
       );
     }).join('');

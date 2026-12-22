@@ -1475,3 +1475,50 @@ html {
   }
 }
 
+
+/* --- 2026-12 hero copy --- */
+.hero-copy {
+  align-items: flex-end;
+  padding: 0 clamp(18px, 4vw, 56px) clamp(22px, 5vh, 56px);
+  background: linear-gradient(180deg, rgba(20, 14, 9, 0) 35%, rgba(20, 14, 9, 0.62) 100%);
+  pointer-events: none;
+}
+.hero-copy-inner { max-width: 620px; color: #fff; pointer-events: auto; }
+.hero-eyebrow {
+  margin: 0 0 10px;
+  font-size: 13px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: #f2dfc4;
+}
+.hero-title {
+  margin: 0 0 12px;
+  font-family: "Mogul Cricket", "Georgia", "Times New Roman", serif;
+  font-weight: 600;
+  font-size: clamp(30px, 4.6vw, 58px);
+  line-height: 1.08;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35);
+}
+.hero-sub { margin: 0 0 20px; font-size: clamp(15px, 1.4vw, 18px); line-height: 1.5; color: #f6ede1; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.hero-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 0 24px; border-radius: 999px;
+  font-weight: 600; font-size: 15px; text-decoration: none;
+  transition: transform .15s ease, background .15s ease;
+}
+.hero-btn:hover { transform: translateY(-1px); }
+.hero-btn-primary { background: #f7efe3; color: #2f261d; }
+.hero-btn-primary:hover { background: #fff; }
+.hero-btn-ghost { border: 1.5px solid rgba(255,255,255,.8); color: #fff; background: rgba(255,255,255,.08); backdrop-filter: blur(4px); }
+.hero-btn-ghost:hover { background: rgba(255,255,255,.18); }
+#products { scroll-margin-top: 90px; }
+@media (max-width: 760px) {
+  .hero-copy { padding: 0 16px 20px; }
+  .hero-actions .hero-btn { flex: 1 1 auto; }
+}
+@media (max-width: 760px) {
+  .hero-copy { background: linear-gradient(180deg, rgba(20, 14, 9, 0.1) 10%, rgba(20, 14, 9, 0.78) 100%); }
+  .hero-eyebrow { color: #fff; font-weight: 600; }
+}
+.hero-eyebrow, .hero-sub { text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45); }

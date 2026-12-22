@@ -17,14 +17,14 @@
           colors: ['Байгалийн цагаан', 'Шаргал', 'Саарал', 'Бор', 'Ногоон'],
           colorImages: ['images/small round/white.jpg', 'images/small round/beige.jpg', 'images/small round/grey.jpg', 'images/small round/brown.jpg', 'images/small round/green.jpg'],
           patterns: ['Буга', 'Янгир', 'Хонь', 'Чоно', 'Үнэг', 'Өлзий хээ'],
-          item_bullet1: 'Нарийн ноост меронус хонины нэхийгээр урлав.',
+          item_bullet1: 'Нарийн ноост меринос хонины нэхийгээр урлав.',
           item_bullet1_en: 'Made from fine merino sheepskin wool.',
           item_bullet2: 'Оффис сандал, гал тогооны сандал, хүүхдийн хичээлийн сандал зэрэгт дэвсэж ашиглана.',
           item_bullet2_en: 'Suitable for office chairs, kitchen chairs, and children\'s study chairs.',
-          item_bullet3: 'Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийг татахгүй давуу талтай.',
-          item_bullet3_en: 'Sheepskin provides soft warmth and is naturally moisture-resistant.',
-          description: 'Нарийн ноост меронус хонины нэхийгээр урлав. Оффис сандал, гал тогооны сандал, хүүхдийн хичээлийн сандал зэрэгт дэвсэж ашиглана. Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийг татахгүй давуу талтай.',
-          description_en: 'Crafted from fine merino sheepskin. Ideal for office chairs, kitchen chairs, and children\'s study chairs. Sheepskin provides soft warmth and is naturally moisture-resistant.'
+          item_bullet3: 'Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийгийг шингээж, агаар нэвтрүүлдэг давуу талтай.',
+          item_bullet3_en: 'Sheepskin provides soft warmth and naturally wicks away moisture.',
+          description: 'Нарийн ноост меринос хонины нэхийгээр урлав. Оффис сандал, гал тогооны сандал, хүүхдийн хичээлийн сандал зэрэгт дэвсэж ашиглана. Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийгийг шингээж, агаар нэвтрүүлдэг давуу талтай.',
+          description_en: 'Crafted from fine merino sheepskin. Ideal for office chairs, kitchen chairs, and children\'s study chairs. Sheepskin provides soft warmth and naturally wicks away moisture.'
         },
         {
           id: 'nehii-90x60',
@@ -39,13 +39,13 @@
           colors: ['Байгалийн цагаан', 'Шаргал', 'Саарал', 'Бор', 'Ногоон'],
           colorImages: ['images/small round/white.jpg', 'images/small round/beige.jpg', 'images/small round/grey.jpg', 'images/small round/brown.jpg', 'images/small round/green.jpg'],
           patterns: ['Буга', 'Янгир', 'Хонь', 'Чоно', 'Үнэг', 'Өлзий хээ'],
-          item_bullet1: 'Нарийн ноост меронус хонины нэхийгээр урлав.',
+          item_bullet1: 'Нарийн ноост меринос хонины нэхийгээр урлав.',
           item_bullet1_en: 'Made from fine merino sheepskin wool.',
           item_bullet2: 'Хүүхдийн тэрэг дээр, орны хөлд, буйдан дээр, сандал дээр дэвсэж ашиглана.',
           item_bullet2_en: 'Suitable for strollers, bed sides, sofas, and chairs.',
-          item_bullet3: 'Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийг татахгүй давуу талтай.',
-          item_bullet3_en: 'Sheepskin provides soft warmth and is naturally moisture-resistant.',
-          description: 'Нарийн ноост меронус хонины нэхийгээр урласан 60*90см хэмжээтэй олбог. Хүүхдийн тэрэг, орны хөл, буйдан, сандал зэрэгт дэвсэж ашиглахад тохиромжтой.',
+          item_bullet3: 'Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийгийг шингээж, агаар нэвтрүүлдэг давуу талтай.',
+          item_bullet3_en: 'Sheepskin provides soft warmth and naturally wicks away moisture.',
+          description: 'Нарийн ноост меринос хонины нэхийгээр урласан 60*90см хэмжээтэй олбог. Хүүхдийн тэрэг, орны хөл, буйдан, сандал зэрэгт дэвсэж ашиглахад тохиромжтой.',
           description_en: 'A 60*90cm sheepskin pad made from fine merino wool. Ideal for strollers, beside the bed, sofas, and chairs.'
         },
         {
@@ -61,14 +61,14 @@
           colors: ['Байгалийн цагаан', 'Шаргал', 'Саарал', 'Бор', 'Ногоон'],
           colorImages: ['images/small round/white.jpg', 'images/small round/beige.jpg', 'images/small round/grey.jpg', 'images/small round/brown.jpg', 'images/small round/green.jpg'],
           patterns: ['Буга', 'Янгир', 'Хонь', 'Чоно', 'Үнэг', 'Өлзий хээ'],
-          item_bullet1: 'Нарийн ноост меронус хонины нэхийгээр урлав.',
+          item_bullet1: 'Нарийн ноост меринос хонины нэхийгээр урлав.',
           item_bullet1_en: 'Made from fine merino sheepskin wool.',
           item_bullet2: 'Буйдан дээр, орны хөлд, зочны өрөөнд, орон дээр дэвсэж ашиглана.',
           item_bullet2_en: 'Suitable for sofas, bed sides, living rooms, and as a bed layer.',
-          item_bullet3: 'Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийг татахгүй давуу талтай.',
-          item_bullet3_en: 'Sheepskin provides soft warmth and is naturally moisture-resistant.',
-          description: 'Нэхий олбог-180*140см, 810,000₮. Нарийн ноост меронус хонины нэхийгээр урласан бөгөөд буйдан дээр, орны хөлд, зочны өрөөнд, орон дээр дэвсэж ашиглахад тохиромжтой. Хонины нэхий нь зөөлөн дулаан мэдрэмж өгч, чийг татахгүй давуу талтай.',
-          description_en: 'Sheepskin Pad 180*140 cm, 810,000₮. Crafted from fine merino sheepskin, suitable for sofas, bed sides, living rooms, and bed layering. It provides soft warmth and is naturally moisture-resistant.'
+          item_bullet3: 'Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийгийг шингээж, агаар нэвтрүүлдэг давуу талтай.',
+          item_bullet3_en: 'Sheepskin provides soft warmth and naturally wicks away moisture.',
+          description: 'Нэхий олбог-180*140см, 810,000₮. Нарийн ноост меринос хонины нэхийгээр урласан бөгөөд буйдан дээр, орны хөлд, зочны өрөөнд, орон дээр дэвсэж ашиглахад тохиромжтой. Хонины нэхий нь зөөлөн дулаан мэдрэмж өгч, чийгийг шингээж, агаар нэвтрүүлдэг давуу талтай.',
+          description_en: 'Sheepskin Pad 180*140 cm, 810,000₮. Crafted from fine merino sheepskin, suitable for sofas, bed sides, living rooms, and bed layering. It provides soft warmth and naturally wicks away moisture.'
         }
       ]
     },
@@ -89,16 +89,16 @@
           colors: ['Байгалийн цагаан', 'Шаргал', 'Саарал', 'Бор', 'Ногоон'],
           colorImages: ['images/small round/white.jpg', 'images/small round/beige.jpg', 'images/small round/grey.jpg', 'images/small round/brown.jpg', 'images/small round/green.jpg'],
           patterns: ['Буга', 'Янгир', 'Хонь', 'Чоно', 'Үнэг', 'Өлзий хээ'],
-          item_bullet1: 'Нарийн ноост меронус хонины нэхийгээр урлав.',
+          item_bullet1: 'Нарийн ноост меринос хонины нэхийгээр урлав.',
           item_bullet1_en: 'Made from fine merino sheepskin wool.',
           item_bullet2: '2 нэхий холбосон загвар.',
           item_bullet2_en: 'A design made by connecting two sheepskins.',
           item_bullet3: 'Буйдан дээр, орны хөлд, орон дээр дэвсэж ашиглана.',
           item_bullet3_en: 'Suitable for sofas, bed sides, and bed layering.',
-          item_bullet4: 'Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийг татахгүй давуу талтай.',
-          item_bullet4_en: 'Sheepskin provides soft warmth and is naturally moisture-resistant.',
-          description: 'Буйдангийн бүтээлэг 180*60см, 286,000₮. Нарийн ноост меронус хонины нэхийгээр урласан 2 нэхий холбосон загвар бөгөөд буйдан дээр, орны хөлд, орон дээр дэвсэж ашиглахад тохиромжтой. Хонины нэхий нь зөөлөн дулаан мэдрэмж өгч, чийг татахгүй давуу талтай.',
-          description_en: 'Sofa Cover 180*60 cm, 286,000₮. Made from fine merino sheepskin in a two-piece connected design, suitable for sofas, bed sides, and bed layering. It provides soft warmth and is naturally moisture-resistant.'
+          item_bullet4: 'Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийгийг шингээж, агаар нэвтрүүлдэг давуу талтай.',
+          item_bullet4_en: 'Sheepskin provides soft warmth and naturally wicks away moisture.',
+          description: 'Буйдангийн бүтээлэг 180*60см, 286,000₮. Нарийн ноост меринос хонины нэхийгээр урласан 2 нэхий холбосон загвар бөгөөд буйдан дээр, орны хөлд, орон дээр дэвсэж ашиглахад тохиромжтой. Хонины нэхий нь зөөлөн дулаан мэдрэмж өгч, чийгийг шингээж, агаар нэвтрүүлдэг давуу талтай.',
+          description_en: 'Sofa Cover 180*60 cm, 286,000₮. Made from fine merino sheepskin in a two-piece connected design, suitable for sofas, bed sides, and bed layering. It provides soft warmth and naturally wicks away moisture.'
         },
         {
           id: 'sofa-double',
@@ -113,16 +113,16 @@
           colors: ['Байгалийн цагаан', 'Шаргал', 'Саарал', 'Бор', 'Ногоон'],
           colorImages: ['images/small round/white.jpg', 'images/small round/beige.jpg', 'images/small round/grey.jpg', 'images/small round/brown.jpg', 'images/small round/green.jpg'],
           patterns: ['Буга', 'Янгир', 'Хонь', 'Чоно', 'Үнэг', 'Өлзий хээ'],
-          item_bullet1: 'Нарийн ноост меронус хонины нэхийгээр урлав.',
+          item_bullet1: 'Нарийн ноост меринос хонины нэхийгээр урлав.',
           item_bullet1_en: 'Made from fine merino sheepskin wool.',
           item_bullet2: '3 нэхий холбосон загвар.',
           item_bullet2_en: 'A design made by connecting three sheepskins.',
           item_bullet3: 'Буйдан дээр, орны хөлд, орон дээр дэвсэж ашиглана.',
           item_bullet3_en: 'Suitable for sofas, bed sides, and bed layering.',
-          item_bullet4: 'Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийг татахгүй давуу талтай.',
-          item_bullet4_en: 'Sheepskin provides soft warmth and is naturally moisture-resistant.',
-          description: 'Буйдангийн бүтээлэг 240*60см, 390,000₮. Нарийн ноост меронус хонины нэхийгээр урласан 3 нэхий холбосон загвар бөгөөд буйдан дээр, орны хөлд, орон дээр дэвсэж ашиглахад тохиромжтой. Хонины нэхий нь зөөлөн дулаан мэдрэмж өгч, чийг татахгүй давуу талтай.',
-          description_en: 'Sofa Cover 240*60 cm, 390,000₮. Made from fine merino sheepskin in a three-piece connected design, suitable for sofas, bed sides, and bed layering. It provides soft warmth and is naturally moisture-resistant.'
+          item_bullet4: 'Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийгийг шингээж, агаар нэвтрүүлдэг давуу талтай.',
+          item_bullet4_en: 'Sheepskin provides soft warmth and naturally wicks away moisture.',
+          description: 'Буйдангийн бүтээлэг 240*60см, 390,000₮. Нарийн ноост меринос хонины нэхийгээр урласан 3 нэхий холбосон загвар бөгөөд буйдан дээр, орны хөлд, орон дээр дэвсэж ашиглахад тохиромжтой. Хонины нэхий нь зөөлөн дулаан мэдрэмж өгч, чийгийг шингээж, агаар нэвтрүүлдэг давуу талтай.',
+          description_en: 'Sofa Cover 240*60 cm, 390,000₮. Made from fine merino sheepskin in a three-piece connected design, suitable for sofas, bed sides, and bed layering. It provides soft warmth and naturally wicks away moisture.'
         },
         {
           id: 'sofa-corner',
@@ -318,12 +318,12 @@
           price_en: '181,000₮',
           sizes: ['1ш'],
           colors: ['Цагаан', 'Бор', 'Саарал'],
-          item_bullet1: 'Хонины нэхий суудлын бүрээс нь халуунд чийг татахгүй, хүйтэнд хайрахгүй давуу талтай.',
-          item_bullet1_en: 'The sheepskin seat cover does not absorb moisture in heat and does not feel harsh in cold weather.',
-          item_bullet2: 'Нарийн ноост меронус хонины нэхийгээр урлав.',
+          item_bullet1: 'Хонины нэхий суудлын бүрээс нь халуунд хөлрүүлэхгүй, хүйтэнд хайрахгүй давуу талтай.',
+          item_bullet1_en: 'The sheepskin seat cover keeps you from sweating in the heat and stays warm in the cold.',
+          item_bullet2: 'Нарийн ноост меринос хонины нэхийгээр урлав.',
           item_bullet2_en: 'Made from fine merino sheepskin wool.',
-          description: 'Урд суудлын бүрээс. 1ш – 181,000төг. Өнгө: Цагаан, бор, саарал. Хонины нэхий суудлын бүрээс нь халуунд чийг татахгүй, хүйтэнд хайрахгүй давуу талтай.',
-          description_en: 'Front Seat Cover. 1 pc - 181,000 MNT. Color: White, Brown, Gray. The sheepskin seat cover does not absorb moisture in heat and does not feel harsh in cold weather.'
+          description: 'Урд суудлын бүрээс. 1ш – 181,000төг. Өнгө: Цагаан, бор, саарал. Хонины нэхий суудлын бүрээс нь халуунд хөлрүүлэхгүй, хүйтэнд хайрахгүй давуу талтай.',
+          description_en: 'Front Seat Cover. 1 pc - 181,000 MNT. Color: White, Brown, Gray. The sheepskin seat cover keeps you from sweating in the heat and stays warm in the cold.'
         },
         {
           id: 'car-seat-full',
@@ -338,12 +338,12 @@
           item_bullet1_en: 'Covers only the lower seat area.',
           item_bullet2: 'Бүрээс тогтоогч резинтэй.',
           item_bullet2_en: 'Includes elastic holders to keep the cover fixed.',
-          item_bullet3: 'Хонины нэхий суудлын бүрээс нь халуунд чийг татахгүй, хүйтэнд хайрахгүй давуу талтай.',
-          item_bullet3_en: 'The sheepskin seat cover does not absorb moisture in heat and does not feel harsh in cold weather.',
-          item_bullet4: 'Нарийн ноост меронус хонины нэхийгээр урлав.',
+          item_bullet3: 'Хонины нэхий суудлын бүрээс нь халуунд хөлрүүлэхгүй, хүйтэнд хайрахгүй давуу талтай.',
+          item_bullet3_en: 'The sheepskin seat cover keeps you from sweating in the heat and stays warm in the cold.',
+          item_bullet4: 'Нарийн ноост меринос хонины нэхийгээр урлав.',
           item_bullet4_en: 'Made from fine merino sheepskin wool.',
-          description: 'Үнэ: 205,000төг. Хэмжээ: 140*60см. Зөвхөн суудлын доод хэсгийг бүрхэнэ. Бүрээс тогтоогч резинтэй. Хонины нэхий суудлын бүрээс нь халуунд чийг татахгүй, хүйтэнд хайрахгүй давуу талтай. Нарийн ноост меронус хонины нэхийгээр урлав.',
-          description_en: 'Price: 205,000 MNT. Size: 140*60 cm. Covers only the lower seat area and includes elastic holders to keep it fixed. The sheepskin seat cover does not absorb moisture in heat and does not feel harsh in cold weather.'
+          description: 'Үнэ: 205,000төг. Хэмжээ: 140*60см. Зөвхөн суудлын доод хэсгийг бүрхэнэ. Бүрээс тогтоогч резинтэй. Хонины нэхий суудлын бүрээс нь халуунд хөлрүүлэхгүй, хүйтэнд хайрахгүй давуу талтай. Нарийн ноост меринос хонины нэхийгээр урлав.',
+          description_en: 'Price: 205,000 MNT. Size: 140*60 cm. Covers only the lower seat area and includes elastic holders to keep it fixed. The sheepskin seat cover keeps you from sweating in the heat and stays warm in the cold.'
         }
       ]
     },

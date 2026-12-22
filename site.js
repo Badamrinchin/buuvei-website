@@ -71,10 +71,16 @@
       mapHeading: 'Google Map байршил',
       phoneLabel: 'Утас: ',
       hoursLabel: 'Цагийн хуваарь',
-      hoursValue: 'Өдөр бүр 10:00-20:00 цаг',
+      hoursValue: 'Өдөр бүр 10:00-19:00 цаг',
       readMore: 'Дэлгэрэнгүй →',
       menuAria: 'Цэс нээх',
-      categoryAriaSuffix: 'ангилал руу орох'
+      categoryAriaSuffix: 'ангилал руу орох',
+      heroEyebrow: 'Гар урлалын нэхий бүтээгдэхүүн',
+      heroTitle: 'Гэрт тань дулаан, зөөлөн тав тух',
+      heroSub: 'Нарийн ноост меринос хонины нэхийгээр урласан олбог, бүтээлэг, суудлын бүрээс.',
+      heroCta: 'Бүтээгдэхүүн үзэх',
+      heroOrder: 'Messenger-ээр асуух',
+      soldOut: 'Дууссан'
     },
     en: {
       navAbout: 'About Us',
@@ -87,10 +93,16 @@
       mapHeading: 'Google Map Location',
       phoneLabel: 'Phone: ',
       hoursLabel: 'Opening Hours',
-      hoursValue: 'Every day 10:00-20:00',
+      hoursValue: 'Every day 10:00-19:00',
       readMore: 'Read more →',
       menuAria: 'Open menu',
-      categoryAriaSuffix: 'open category'
+      categoryAriaSuffix: 'open category',
+      heroEyebrow: 'Handcrafted sheepskin products',
+      heroTitle: 'Warm, soft comfort for your home',
+      heroSub: 'Rugs, sofa covers and car seat covers handcrafted from fine merino sheepskin.',
+      heroCta: 'View products',
+      heroOrder: 'Ask on Messenger',
+      soldOut: 'Sold out'
     }
   };
 
@@ -238,7 +250,13 @@
 
     const copy = translations[state.language];
 
-    target.innerHTML = rows.map((item) => {
+    const isSoldOutRow = (item) => {
+      const t = pickLocalized(item, 'title_mn', 'title_en') || item.title || '';
+      return (getCategorySlugByTitle(t) || getCategorySlugByTitle(item.title || '') || getCategorySlugFallback(item)) === 'ukhriin-khom';
+    };
+    const ordered = rows.filter((item) => !isSoldOutRow(item)).concat(rows.filter(isSoldOutRow));
+
+    target.innerHTML = ordered.map((item) => {
       const displayTitle = pickLocalized(item, 'title_mn', 'title_en') || item.title || '';
       const title = escapeHtml(displayTitle);
       const rawImage = item.image_url || item.image || '';
@@ -251,7 +269,7 @@
       const link = slug ? ('category.html?cat=' + encodeURIComponent(slug)) : '#';
       const isCowhideSoldOut = slug === 'ukhriin-khom';
       const soldOutClass = isCowhideSoldOut ? ' is-sold-out' : '';
-      const soldOutBadge = isCowhideSoldOut ? '<span class="sold-out-label">Дууссан</span>' : '';
+      const soldOutBadge = isCowhideSoldOut ? '<span class="sold-out-label">' + escapeHtml(copy.soldOut) + '</span>' : '';
 
       return (
         '<div class="card' + soldOutClass + '">' +
@@ -390,6 +408,11 @@
     setText('map-heading', copy.mapHeading);
     setText('hours-label', copy.hoursLabel);
     setText('hours-value', copy.hoursValue);
+    setText('hero-eyebrow', copy.heroEyebrow);
+    setText('hero-title', copy.heroTitle);
+    setText('hero-sub', copy.heroSub);
+    setText('hero-cta', copy.heroCta);
+    setText('hero-order', copy.heroOrder);
 
     if (menuToggle) {
       menuToggle.setAttribute('aria-label', copy.menuAria);

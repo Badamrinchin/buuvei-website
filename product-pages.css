@@ -686,3 +686,13 @@ body {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* --- 2026-12: category price --- */
+.poster-card h3 { padding-bottom: 4px; }
+.poster-price {
+  margin: 0;
+  padding: 0 14px 14px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #8b4513;
+}

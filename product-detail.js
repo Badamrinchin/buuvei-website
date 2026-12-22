@@ -386,6 +386,7 @@
     }
 
     title.textContent = pickText(category, 'title', 'title_en');
+    document.title = pickText(item, 'name', 'name_en') + ' | ' + (language === 'en' ? 'Buuvei Brand' : 'Бүүвэй брэнд');
     name.textContent = pickText(item, 'name', 'name_en');
     description.textContent = pickText(item, 'description', 'description_en');
     image.src = item.image;
