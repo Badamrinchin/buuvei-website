@@ -1624,3 +1624,36 @@ html {
   content: ''; position: absolute; left: 23px; top: 18px;
   border-style: solid; border-width: 11px 0 11px 17px; border-color: transparent transparent transparent #fff;
 }
+
+/* --- 2026-12: mobile hero — photos on top, text below (no overlap) --- */
+@media (max-width: 760px) {
+  .hero {
+    height: auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    background: #2f261d;
+    border-radius: 16px;
+  }
+  .hero::after { display: none; }
+  .hero-strip {
+    position: relative;
+    inset: auto;
+    height: 58vw;
+    max-height: 340px;
+    min-height: 210px;
+  }
+  .hero-copy {
+    position: static;
+    inset: auto;
+    display: block;
+    padding: 18px 16px 18px;
+    background: #2f261d;
+  }
+  .hero-eyebrow { font-size: 11.5px; letter-spacing: 1.2px; margin-bottom: 6px; color: #e9c89c; text-shadow: none; }
+  .hero-title { font-size: 26px; line-height: 1.15; margin-bottom: 8px; text-shadow: none; }
+  .hero-sub { font-size: 14.5px; margin-bottom: 14px; color: #e7dccb; text-shadow: none; }
+  .hero-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .hero-btn { min-height: 46px; padding: 0 8px; font-size: 13.5px; text-align: center; white-space: nowrap; }
+  .hero-btn-ghost { backdrop-filter: none; background: transparent; }
+}
