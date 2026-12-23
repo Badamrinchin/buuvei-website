@@ -1657,3 +1657,59 @@ html {
   .hero-btn { min-height: 46px; padding: 0 8px; font-size: 13.5px; text-align: center; white-space: nowrap; }
   .hero-btn-ghost { backdrop-filter: none; background: transparent; }
 }
+
+/* --- 2026-12: premium refresh --- */
+.hero-title, .gift-guide h2 {
+  font-family: "Cormorant Garamond", "Georgia", "Times New Roman", serif;
+  font-weight: 600;
+  letter-spacing: .2px;
+}
+.hero-title { font-size: clamp(34px, 4.4vw, 60px); line-height: 1.02; }
+
+/* Delivery strip: slim, hairline, no boxes */
+.perks {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  margin: 4px auto 18px;
+  padding: 16px 0;
+  border-top: 1px solid #e4d8c6;
+  border-bottom: 1px solid #e4d8c6;
+}
+.perk {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 2px 10px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.perk + .perk { border-left: 1px solid #e4d8c6; }
+.perk svg { width: 22px; height: 22px; fill: none; stroke: #8b6a43; }
+.perk strong { font-size: 13.5px; font-weight: 600; letter-spacing: .2px; color: #2a2119; margin-bottom: 2px; }
+.perk span { font-size: 12px; color: #8a7a66; }
+
+@media (max-width: 760px) {
+  /* Hero: photos on top, quiet ivory caption below */
+  .hero { background: #fbf7f1; border: 1px solid #ece2d4; }
+  .hero-copy { background: #fbf7f1; padding: 20px 18px 20px; text-align: center; }
+  .hero-title { color: #2a2119; font-size: 30px; line-height: 1.05; margin: 0 0 16px; }
+  .hero-sub { display: none; }
+  .hero-actions { display: flex; justify-content: center; }
+  .hero-btn-ghost { display: none; }
+  .hero-btn-primary {
+    background: #2a2119; color: #f6efe4; min-height: 46px; padding: 0 28px;
+    font-size: 13px; letter-spacing: 1.4px; text-transform: uppercase; font-weight: 600;
+  }
+  .perks { width: calc(100% - 24px); grid-template-columns: repeat(3, 1fr); gap: 0; padding: 14px 0; }
+  .perk { padding: 0 6px; gap: 6px; }
+  .perk strong { font-size: 12px; line-height: 1.3; }
+  .perk span { font-size: 11px; line-height: 1.3; }
+  .gift-guide h2 { font-size: 30px; }
+}
+@media (max-width: 760px) {
+  .gift-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -18px; padding-right: 18px; }
+  .gift-tabs::-webkit-scrollbar { display: none; }
+  .gift-tab { flex: none; font-size: 13px; min-height: 38px; padding: 0 14px; }
+}

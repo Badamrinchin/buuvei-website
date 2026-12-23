@@ -81,9 +81,9 @@
       heroCta: 'Бүтээгдэхүүн үзэх',
       heroOrder: 'Messenger-ээр асуух',
       soldOut: 'Дууссан',
-      perk1t: 'Дараа өдөртөө хүргэнэ', perk1d: 'УБ хот дотор 8,000₮. Яаралтай бол UBCab-аар.',
-      perk2t: '48 цагийн буцаалт', perk2d: 'Чанар, үзэмж алдагдаагүй бол буцаана.',
-      perk3t: 'Хүүгүй зээлээр', perk3d: 'Storepay, Pocket-оор урьдчилгаагүй авна.'
+      perk1t: 'Дараа өдөртөө хүргэнэ', perk1d: 'УБ дотор 8,000₮',
+      perk2t: '48 цагийн буцаалт', perk2d: 'Үзэмж алдагдаагүй бол',
+      perk3t: 'Хүүгүй зээл', perk3d: 'Storepay, Pocket'
     },
     en: {
       navAbout: 'About Us',
@@ -106,9 +106,9 @@
       heroCta: 'View products',
       heroOrder: 'Ask on Messenger',
       soldOut: 'Sold out',
-      perk1t: 'Next-day delivery', perk1d: '8,000₮ within Ulaanbaatar. Express by UBCab.',
-      perk2t: '48-hour returns', perk2d: 'If the product is undamaged and as received.',
-      perk3t: 'Interest-free installments', perk3d: 'No down payment with Storepay or Pocket.'
+      perk1t: 'Next-day delivery', perk1d: '8,000₮ in Ulaanbaatar',
+      perk2t: '48-hour returns', perk2d: 'If undamaged',
+      perk3t: 'Interest-free', perk3d: 'Storepay, Pocket'
     }
   };
 

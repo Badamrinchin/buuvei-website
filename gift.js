@@ -14,17 +14,17 @@
     mn: {
       eyebrow: 'Бэлгийн санаа',
       title: 'Цагаан сарын бэлэг',
-      sub: 'Ахмадууд, хамт олон, ойр дотныхондоо дулаан, удаан эдлэгдэх бэлэг барина уу.',
+      sub: 'Ахмадууд, хамт олондоо дулаан бэлэг.',
       from: '-өөс эхлэн',
       corpTitle: 'Байгууллагын бэлэг',
-      corpText: 'Хамт олон, харилцагчдадаа олноор нь бэлэг авах бол үнийн санал илгээнэ.',
+      corpText: 'Олноор авах бол үнийн санал илгээнэ.',
       corpMsg: 'Үнийн санал авах',
       corpCall: 'Залгах'
     },
     en: {
       eyebrow: 'Gift ideas',
       title: 'Tsagaan Sar gifts',
-      sub: 'Warm, long-lasting gifts for elders, colleagues and loved ones.',
+      sub: 'Warm gifts for elders and colleagues.',
       from: 'from ',
       corpTitle: 'Corporate gifts',
       corpText: 'Buying gifts in bulk for your team or partners? We will send you a quote.',
@@ -81,7 +81,6 @@
 
     root.innerHTML =
       '<div class="gift-head">' +
-        '<p class="gift-eyebrow">' + t.eyebrow + '</p>' +
         '<h2>' + t.title + '</h2>' +
         '<p class="gift-sub">' + t.sub + '</p>' +
         '<div class="gift-tabs" role="tablist">' +
