@@ -357,16 +357,16 @@
           name_en: 'Mongol Gift',
           image: 'images/gift.jpg',
           useShowcase: true,
-          price: '284800төг',
-          price_en: '284800 MNT',
+          price: '281,000₮',
+          price_en: '281,000₮',
           item_bullet1: 'Нэхий олбог 90*60см - 1ш',
           item_bullet1_en: 'Sheepskin seat pad 90*60 cm - 1 pc',
           item_bullet2: 'Дүүрэн таваг 14см диаметр - 1ш',
           item_bullet2_en: 'Deep plate, 14 cm diameter - 1 pc',
           item_bullet3: 'Шимийн охь /Хос тагштай/ - 1ш',
           item_bullet3_en: 'Shimiin Okh /with pair cups/ - 1 pc',
-          description: 'Монгол бэлэг багц (Багцын үнэ: 284800төг): Нэхий олбог 90*60см - 1ш, Дүүрэн таваг 14см диаметр - 1ш, Шимийн охь /Хос тагштай/ - 1ш.',
-          description_en: 'Mongol gift set (Bundle price: 284800 MNT): Sheepskin seat pad 90*60 cm - 1 pc, Deep plate 14 cm diameter - 1 pc, Shimiin Okh /with pair cups/ - 1 pc.'
+          description: 'Монгол бэлэг багц (Багцын үнэ: 281,000₮): Нэхий олбог 90*60см - 1ш, Дүүрэн таваг 14см диаметр - 1ш, Шимийн охь /Хос тагштай/ - 1ш.',
+          description_en: 'Mongol gift set (Bundle price: 281,000₮): Sheepskin seat pad 90*60 cm - 1 pc, Deep plate 14 cm diameter - 1 pc, Shimiin Okh /with pair cups/ - 1 pc.'
         }
       ]
     }
