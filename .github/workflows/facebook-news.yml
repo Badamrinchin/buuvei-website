@@ -1,0 +1,40 @@
+name: Facebook мэдээ татах
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'   # 3 цаг тутам
+  workflow_dispatch:          # Actions хэсгээс гараар ажиллуулах боломжтой
+
+permissions:
+  contents: write
+
+concurrency:
+  group: facebook-news
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Постуудыг татах
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: node scripts/fetch-facebook.mjs
+
+      - name: Өөрчлөлтийг хадгалах
+        run: |
+          if [ -n "$(git status --porcelain news-fb.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add news-fb.json
+            git commit -m "Facebook мэдээ шинэчлэв"
+            git push
+          else
+            echo "Өөрчлөлт алга"
+          fi
