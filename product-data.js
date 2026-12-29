@@ -130,18 +130,18 @@
           name_en: 'Sofa Cover - Corner Set',
           image: 'images/shootoi.jpg',
           useShowcase: true,
-          price: 'Үнэ:\n1мкв = 360,000₮\nСтандарт 180*60см = 380,000₮',
-          price_en: 'Price:\n1 sq.m = 360,000 MNT\nStandard 180*60cm = 380,000 MNT',
+          price: 'Үнэ:\n1мкв = 360,000₮\nСтандарт 180*60см = 388,000₮',
+          price_en: 'Price:\n1 sq.m = 360,000 MNT\nStandard 180*60cm = 388,000 MNT',
           item_bullet1: 'Шоотой загвар нь таны хүссэн хэмжээгээр гарах боломжтой. /Хамгийн томдоо 200*200см/',
           item_bullet1_en: 'The corner-pattern design can be made to your requested size, up to 200*200 cm.',
           item_bullet2: '1мкв = 360,000 төгрөгөөр гарна.',
           item_bullet2_en: 'Pricing starts from 360,000 MNT per square meter.',
-          item_bullet3: '3 хүний суудалтай буйдангийн бүтээлгийн стандарт хэмжээ 180*60см байдаг. Үнэ: 380,000төг.',
-          item_bullet3_en: 'For a 3-seat sofa, the standard size is 180*60 cm. Price: 380,000 MNT.',
+          item_bullet3: '3 хүний суудалтай буйдангийн бүтээлгийн стандарт хэмжээ 180*60см байдаг. Үнэ: 388,000төг.',
+          item_bullet3_en: 'For a 3-seat sofa, the standard size is 180*60 cm. Price: 388,000 MNT.',
           item_bullet4: 'Дэлгүүр дээр бэлэн загварууд худалдаалагдаж байна.',
           item_bullet4_en: 'Ready-made models are available in-store.',
-          description: 'Шоотой загвар нь таны хүссэн хэмжээгээр гарах боломжтой (хамгийн томдоо 200*200см). 1мкв = 360,000 төгрөгөөр гарна. 3 хүний суудалтай буйдангийн бүтээлгийн стандарт хэмжээ 180*60см бөгөөд үнэ 380,000 төгрөг. Дэлгүүр дээр бэлэн загварууд худалдаалагдаж байна.',
-          description_en: 'The corner-pattern model can be made in custom sizes up to 200*200 cm. Pricing is 360,000 MNT per sq.m. The standard size for a 3-seat sofa is 180*60 cm at 380,000 MNT. Ready-made models are available in-store.'
+          description: 'Шоотой загвар нь таны хүссэн хэмжээгээр гарах боломжтой (хамгийн томдоо 200*200см). 1мкв = 360,000 төгрөгөөр гарна. 3 хүний суудалтай буйдангийн бүтээлгийн стандарт хэмжээ 180*60см бөгөөд үнэ 388,000 төгрөг. Дэлгүүр дээр бэлэн загварууд худалдаалагдаж байна.',
+          description_en: 'The corner-pattern model can be made in custom sizes up to 200*200 cm. Pricing is 360,000 MNT per sq.m. The standard size for a 3-seat sofa is 180*60 cm at 388,000 MNT. Ready-made models are available in-store.'
         }
       ]
     },
