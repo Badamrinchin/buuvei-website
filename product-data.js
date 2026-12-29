@@ -107,8 +107,8 @@
           image: 'images/18060.jpg',
           gallery: ['images/18060.jpg'],
           useShowcase: true,
-          price: '390,000₮',
-          price_en: '390,000₮',
+          price: '429,000₮',
+          price_en: '429,000₮',
           sizes: ['240*60см'],
           colors: ['Байгалийн цагаан', 'Шаргал', 'Саарал', 'Бор', 'Ногоон'],
           colorImages: ['images/small round/white.jpg', 'images/small round/beige.jpg', 'images/small round/grey.jpg', 'images/small round/brown.jpg', 'images/small round/green.jpg'],
@@ -121,8 +121,8 @@
           item_bullet3_en: 'Suitable for sofas, bed sides, and bed layering.',
           item_bullet4: 'Хонины нэхий нь зөөлөн дулаан мэдрэмж өгөхөөс гадна, чийгийг шингээж, агаар нэвтрүүлдэг давуу талтай.',
           item_bullet4_en: 'Sheepskin provides soft warmth and naturally wicks away moisture.',
-          description: 'Буйдангийн бүтээлэг 240*60см, 390,000₮. Нарийн ноост меринос хонины нэхийгээр урласан 3 нэхий холбосон загвар бөгөөд буйдан дээр, орны хөлд, орон дээр дэвсэж ашиглахад тохиромжтой. Хонины нэхий нь зөөлөн дулаан мэдрэмж өгч, чийгийг шингээж, агаар нэвтрүүлдэг давуу талтай.',
-          description_en: 'Sofa Cover 240*60 cm, 390,000₮. Made from fine merino sheepskin in a three-piece connected design, suitable for sofas, bed sides, and bed layering. It provides soft warmth and naturally wicks away moisture.'
+          description: 'Буйдангийн бүтээлэг 240*60см, 429,000₮. Нарийн ноост меринос хонины нэхийгээр урласан 3 нэхий холбосон загвар бөгөөд буйдан дээр, орны хөлд, орон дээр дэвсэж ашиглахад тохиромжтой. Хонины нэхий нь зөөлөн дулаан мэдрэмж өгч, чийгийг шингээж, агаар нэвтрүүлдэг давуу талтай.',
+          description_en: 'Sofa Cover 240*60 cm, 429,000₮. Made from fine merino sheepskin in a three-piece connected design, suitable for sofas, bed sides, and bed layering. It provides soft warmth and naturally wicks away moisture.'
         },
         {
           id: 'sofa-corner',
